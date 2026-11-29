@@ -799,7 +799,7 @@ _close_
 
 - - -
 
-### **Last updated:** November 24, 2026
+### **Last updated:** December 2, 2026
 
 Table of contents
 -----------------
@@ -1008,7 +1008,7 @@ Please [respect others' rights](https://policies.google.com/terms/generative-ai/
 Questions
 ---------
 
-**Last updated:** November 24, 2026
+**Last updated:** December 2, 2026
 
 [Expand all](#privacy_questions&gemini_apps&right_to_object&legal_basis&ads&human_review&retention&feedback&keep_activity_setting&audio_live&saved_info&past_chats&signed_out&location_info&precise_location&assistant_data&mobile_permissions&uploaded_images&google_photos_content&data_exchange&app_data_personalization&comms_ext&agent_browser_data&turn_off_spark&live_data&chrome_data&mydata_screen_automation&mydata_agentic_calling&shopping_cart&shopping_data&gems_from_labs_data&import_chats&notebook_data&avatar_data&canvas_data&janus_stw&tos) [Collapse all](https://support.google.com/gemini/answer/13594961#privacy_questions)
 
@@ -1067,13 +1067,13 @@ Google’s legal bases are:
 
 *   **Performance of a contract.** We process your Gemini Apps information, and any of your other information you give Gemini Apps permission to process, including when you connect Gemini Apps to another service, so that we can provide and maintain the Gemini Apps service you have requested under the [Google Terms of Service](https://policies.google.com/terms). For example, we process your Gemini Apps information to respond to your queries, and to provide various Gemini Apps features and functionalities such as video generation, image editing, and using screen actions to chat with Gemini.
 *   **Google and third parties' legitimate interests with appropriate safeguards to protect your privacy.**
-    *   We process information from publicly accessible sources and your Gemini Apps information so that we can provide, maintain, improve, and develop Google products, services, and machine learning technologies.
-        *   Processing this information for this purpose is necessary for the legitimate interests of Google and our users in:
+    *   We process information from publicly accessible sources and personal data in Gemini Apps so that we can provide, maintain, improve, and develop Google products, services, and machine learning technologies.
+        *   Except where we rely on your consent, processing this information for this purpose is necessary for the legitimate interests of Google and our users in:
             *   Providing, maintaining, and improving our services to meet the needs of our users (such as using chats to improve models and Gemini Apps' responses for safety and accuracy).
             *   Developing new products and features that are useful for our users (such as learning how to route requests to new models best suited to answer a particular question or training new models to handle these requests).
             *   Understanding how people use our services to ensure and improve the performance of our services (such as generating metrics to understand how users are using Gemini Apps to better tailor user experience).
             *   Customizing our services to provide users with a better experience (such as using your location information and your past conversations so Gemini Apps provide a more relevant answer).
-    *   We also process your Gemini Apps information so that we can maintain the functionality, safety and reliability of Gemini Apps, including by detecting, preventing, and responding to fraud, abuse, security risks, and technical issues that could affect Google, our users, or the public.
+    *   We also process personal data in Gemini Apps so that we can maintain the functionality, safety and reliability of Gemini Apps, including by detecting, preventing, and responding to fraud, abuse, security risks, and technical issues that could affect Google, our users, or the public.
         *   Processing this information for this purpose is necessary for the legitimate interests of Google, our users, and the public in:
             *   Detecting, preventing, or otherwise addressing fraud, abuse, security, or technical issues with our services (such as fixing bugs and troubleshooting failures).
             *   Protecting against harm to the rights, property, or safety of Google, our users, or the public as required or permitted by law (such as updating safety classifiers and model filters).
@@ -1083,6 +1083,7 @@ Google’s legal bases are:
     *   To respond to your request, for example to summarize an email from a named contact, we process personal data about others that you've given Gemini Apps (such as when you ask Gemini Apps to retrieve information from Google Workspace or Google Photos).
 *   **Legal obligations.** We’ll also process your Gemini Apps information to meet any applicable law, regulation, legal process, or enforceable governmental request (such as if we get a legal request for information from a governmental authority).
 *   **Your consent.** We rely on your consent when you use certain features such as [Voice Match](https://support.google.com/gemini?p=ph_vm), [Memory](https://support.google.com/gemini/answer/16598469), and when you allow Google to use your [audio & Live recordings to improve Google services for everyone](https://myactivity.google.com/product/gemini?utm_source=help). Where we rely on your consent to process information, you will have the right to withdraw your consent at any time.
+    
 
 Do you use my Gemini Apps chats to show me ads?
 
@@ -1183,8 +1184,6 @@ Your future chats won’t appear in your History.
 *   Other settings like [Search Services History](https://support.google.com/websearch/answer/54068) or [Timeline](https://support.google.com/accounts/answer/14200149) may continue to save data related to your use of other Google services.
 *   Deleting history doesn’t delete remote browser data or remote code execution data. [Learn more about your choices](https://support.google.com/gemini?p=lm_agent_choices).
 *   Deleting history doesn’t delete data from other Google services. [Learn more about how Google services retain data](https://policies.google.com/technologies/retention?utm_source=gemini_connected_content_apps&utm_medium=connected_content_apps_setting_flow).
-*   Deleting history does not delete your texts with Gemini from your messaging app or carrier.
-*   You can’t  connect Gemini chats to Personal Intelligence in AI Mode when History is off.
 
 You can [manage this setting](https://support.google.com/gemini/answer/13278892) anytime.
 
@@ -1204,7 +1203,7 @@ You can control whether Google uses your chat content, including text & attachme
 
 #### If this setting is on:
 
-Google uses the content of your future chats to train generative AI models.
+Google uses the content of your chats to train generative AI models.
 
 This includes:
 
@@ -1386,7 +1385,7 @@ Data shared between Gemini and Connected Apps plus other Google services include
 *   Info from your Gemini chats
 *   Info about your device and preferences (like language)
 *   Info about your [location](#location_info)
-*   Info and content from your Connected Apps (like emails, files, events, photos, and videos)
+*   Info and content from your Connected Apps (like your saved data from Search services and YouTube, emails, files, events, photos, and videos)
 
 #### How your data is used
 
@@ -1394,7 +1393,7 @@ Gemini uses data from Connected Apps per the [Gemini Apps Privacy Notice](#priva
 
 Data that Gemini shares with other Google services is used per the [Google Privacy Policy](https://policies.google.com/privacy), including for product improvement. When you ask Gemini to do things for you, Gemini shares necessary data with others on your behalf to help complete your tasks. Third-party apps use data from Gemini consistent with their own privacy policies and terms.
 
-(Coming soon) Eligible users can connect Gemini chats as a Google content app when using Personal Intelligence in AI Mode. If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, Search services will process Gemini chats data to personalize your Search services experience or do things for you. This means Gemini chats data may also be used to show you ads, which may be personalized depending on your settings. [Learn more about connecting Google content apps to Search services](https://support.google.com/websearch/answer/16859283).
+(Coming soon) [Eligible users](https://support.google.com/websearch/answer/16859283) can connect Gemini chats as a Google content app when using Personal Intelligence in AI Mode. If you use Personal Intelligence in AI Mode and choose to connect Gemini chats, Search services will process Gemini chats data to personalize your Search services experience or do things for you. This means Gemini chats data may also be used to show you ads, which may be personalized depending on your settings. [Learn more about connecting Google content apps to Search services](https://support.google.com/websearch/answer/16859283).
 
 #### How to manage your Connected Apps
 
@@ -1415,6 +1414,7 @@ Some Connected Apps such as Phone, Messages, WhatsApp, and Device assistance are
 *   If you ask Gemini Apps to change shared content or control shared devices in other services, those actions may be visible to anyone with access to that shared content or device.
 *   If you text with Gemini for tasks, your texts–which could include information from your Connected Apps (such as Gmail, Drive, Docs, Calendar, and Photos)–may be accessible by your carrier and will be handled subject to their privacy policy and terms.
 *   Before connecting a custom third-party Model Context Protocol (MCP) server to add a custom connected app, make sure you trust that third-party and understand the supported actions. Google does not control, monitor, or secure these servers.
+*   You can’t connect Gemini to Personal Intelligence in AI Mode when History is off.
 
 How can I allow Gemini to personalize my experience with my data from Connected Apps?
 
