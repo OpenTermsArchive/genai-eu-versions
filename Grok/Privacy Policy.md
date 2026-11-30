@@ -1,7 +1,22 @@
-[SpaceXSI Privacy Policy](#spacexsi-privacy-policy)
-===================================================
+SpaceX Super Intelligence Privacy Policy
+========================================
 
 _Last Updated: October 27, 2026 ([previous version](https://x.ai/legal/privacy-policy/previous-2026-10-11))_
+
+On this page
+
+*   [1\. About SpaceXSI and Grok](#1-about-spacexsi-and-grok)
+*   [2\. Personal information we collect (Notice at collection)](#2-personal-information-we-collect-notice-at-collection)
+*   [3\. How we may use personal information](#3-how-we-may-use-personal-information)
+*   [4\. How we may disclose personal information](#4-how-we-may-disclose-personal-information)
+*   [5\. Retention of personal information](#5-retention-of-personal-information)
+*   [6\. Security of personal information](#6-security-of-personal-information)
+*   [7\. Links to other websites](#7-links-to-other-websites)
+*   [8\. Children under the age of 13](#8-children-under-the-age-of-13)
+*   [9\. Privacy rights and choices](#9-privacy-rights-and-choices)
+*   [10\. Changes to this Privacy Policy](#10-changes-to-this-privacy-policy)
+*   [11\. Child safety issues](#11-child-safety-issues)
+*   [12\. How to contact us about privacy requests](#12-how-to-contact-us-about-privacy-requests)
 
 At SpaceX Super Intelligence LLC ("**SpaceXSI**", "**our**", "**us**" or "**we**"), we value your privacy and are committed to being fair, accountable, and transparent in how we handle your personal information. Our Privacy Policy outlines how we collect, use, and disclose your personal information when you use our websites and applications (the Grok mobile app ([iOS](https://apps.apple.com/app/grok/id6670324846) or [Android](https://play.google.com/store/apps/details?id=ai.x.grok)) or the [Grok.com](http://grok.com/) website), and other SpaceXSI services (our "**Service**"). It also describes your privacy rights.
 
@@ -193,8 +208,8 @@ If you have any queries or complaints about our collection, use, or storage of y
 
 - - -
 
-[**SpaceXSI’s Europe Privacy Policy Addendum**](#spacexsis-europe-privacy-policy-addendum)
-==========================================================================================
+**SpaceX Super Intelligence’s Europe Privacy Policy Addendum**
+==============================================================
 
 _Effective: August 24, 2026 ([previous version](https://x.ai/legal/europe-privacy-policy-addendum/previous-2025-04-24))_
 
@@ -250,7 +265,7 @@ We use service providers that may be involved in processing personal information
 
 We share parts of Input Data with Brave Software, Inc., so we can include Brave’s search results in the Service. Brave’s privacy policy is linked [here](https://x.ai/legal/subprocessor-list).
 
-We have [Google Payments](https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=privacynotice&ldl=en-GB), [Apple Pay](https://www.apple.com/legal/privacy/data/en/apple-pay/) and [Stripe](https://stripe.com/privacy) conduct payment processing services (respective privacy policies linked). They do not share your credit card information with us.
+We have [Google Payments](http://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&ldt=privacynotice&ldl=en-GB), [Apple Pay](https://www.apple.com/legal/privacy/data/en/apple-pay/) and [Stripe](https://stripe.com/privacy) conduct payment processing services (respective privacy policies linked). They do not share your credit card information with us.
 
 ### [**13.4 Your rights**](#134-your-rights)
 
