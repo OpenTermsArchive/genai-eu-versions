@@ -1,5 +1,5 @@
-[**SpaceXSI Acceptable Use Policy**](#spacexsi-acceptable-use-policy)
-=====================================================================
+**SpaceX Super Intelligence Acceptable Use Policy**
+===================================================
 
 _Effective: August 14, 2026 ([previous version](https://x.ai/legal/acceptable-use-policy/previous-2026-06-26))_
 
@@ -90,4 +90,6 @@ We report suspected child sexual abuse material to the National Center for Missi
 
 ### Report a violation
 
-You can report violative content directly from Grok by clicking/tapping the three dots and choosing "Report Issue". Alternatively, you can email SpaceXSI directly at [](mailto:support@x.ai)[support@x.ai](mailto:support@x.ai)
+You can report violative content directly from Grok by clicking/tapping the three dots and choosing "Report Issue". Alternatively, you can email SpaceXSI directly at
+
+[support@x.ai](mailto:support@x.ai)
