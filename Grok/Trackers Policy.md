@@ -1,7 +1,13 @@
-[SpaceXSI Cookie Policy](#spacexsi-cookie-policy)
-=================================================
+SpaceX Super Intelligence Cookie Policy
+=======================================
 
 _Effective: November 4, 2026 ([previous version](https://x.ai/legal/cookie-policy/previous-2026-10-12))_
+
+On this page
+
+*   [What are cookies?](#what-are-cookies)
+*   [Why does SpaceXSI use cookies?](#why-does-spacexsi-use-cookies)
+*   [List of cookies](#list-of-cookies)
 
 This Cookie Policy describes what kinds of cookies and similar technologies SpaceXSI uses in connection with our Services (as defined in our [Privacy Policy](https://x.ai/legal/privacy-policy)).Please refer to our Privacy Policy to learn more about how we process your personal information.
 
@@ -145,4 +151,6 @@ Below is a list of cookies used on our Service:
 
 ### Additional information
 
-You can send any questions about SpaceXSI's Cookies Policy to [](mailto:privacy@x.ai)[privacy@x.ai](mailto:privacy@x.ai)
+You can send any questions about SpaceXSI's Cookies Policy to
+
+[privacy@x.ai](mailto:privacy@x.ai)
