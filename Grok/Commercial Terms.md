@@ -1,5 +1,5 @@
-[Terms of Service - Enterprise](#terms-of-service---enterprise)
-===============================================================
+Terms of Service - Enterprise
+=============================
 
 _Last Updated: October 27, 2026_
 
