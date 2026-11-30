@@ -1,7 +1,15 @@
-[**SpaceXSI Brand Guidelines**](#spacexsi-brand-guidelines)
-===========================================================
+**SpaceX Super Intelligence Brand Guidelines**
+==============================================
 
 _February 14, 2025_
+
+On this page
+
+*   [About](#about)
+*   [Content Attribution](#content-attribution)
+*   [Press Releases](#press-releases)
+*   [Usage Terms](#usage-terms)
+*   [Logos](#logos)
 
 [**About**](#about)
 -------------------
@@ -46,8 +54,10 @@ We may grant others the right to use our Marks, but you are not permitted to. An
 
 By using our logos, you agree to the Usage Terms above and further agree to only use our logos exactly as provided at the download link below, without any alteration or adjustment.
 
-[Download Logos](https://data.x.ai/logos/SpaceXAI_Grok_Assets.zip)
+[Download Logos](https://x.ai/images/brand/spacex-logos-svg.zip)
 
 ### Contact us
 
-For questions about brand guidelines, please contact us at [](mailto:legal@x.ai)[legal@x.ai](mailto:legal@x.ai)
+For questions about brand guidelines, please contact us at
+
+[legal@x.ai](mailto:legal@x.ai)
