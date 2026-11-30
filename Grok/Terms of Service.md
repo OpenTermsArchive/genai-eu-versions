@@ -1,7 +1,28 @@
-[Terms of Service - Consumer](#terms-of-service---consumer)
-===========================================================
+Terms of Service - Consumer
+===========================
 
 _Last Updated: October 27, 2026 ([previous version](https://x.ai/legal/terms-of-service/previous-2026-10-12))_
+
+On this page
+
+*   [Welcome to SpaceXSI](#welcome-to-spacexsi)
+*   [1\. Who We Are](#1-who-we-are)
+*   [2\. Registration and Access](#2-registration-and-access)
+*   [3\. Using Our Service](#3-using-our-service)
+*   [4\. User Content](#4-user-content)
+*   [5\. The Service Is Available “As Is”](#5-the-service-is-available-as-is)
+*   [6\. SpaceXSI's Intellectual Property Rights](#6-spacexsis-intellectual-property-rights)
+*   [7\. Privacy and Data Security](#7-privacy-and-data-security)
+*   [8\. Paid Accounts](#8-paid-accounts)
+*   [9\. Termination, Suspension, Discontinuation](#9-termination-suspension-discontinuation)
+*   [10\. Disclaimer of Warranties](#10-disclaimer-of-warranties)
+*   [11\. Indemnity](#11-indemnity)
+*   [12\. Limitation of Liability](#12-limitation-of-liability)
+*   [13\. Removal of Content](#13-removal-of-content)
+*   [14\. Dispute Resolution](#14-dispute-resolution)
+*   [15\. General Provisions](#15-general-provisions)
+*   [Mobile App Specific Terms](#mobile-app-specific-terms)
+*   [Regional Specific Terms](#regional-specific-terms)
 
 [**Welcome to SpaceXSI**](#welcome-to-spacexsi)
 -----------------------------------------------
