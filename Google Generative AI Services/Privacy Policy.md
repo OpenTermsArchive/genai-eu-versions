@@ -833,7 +833,7 @@ Table of contents
         *   [How can I control whether Google uses my chat content, including text & attachments, to train generative AI models?](#train_chats)
         *   [How can I control whether Google uses my audio and Gemini Live videos & screenshares to improve its services?](#audio_live)
         *    [How do I manage what Gemini remembers about me and customize my responses?](#saved_info)
-        *   [How can I control whether Gemini Apps use my past chats to personalize my experience?](#past_chats)
+        *   [How can I control whether Gemini Apps use my past chats and tasks to personalize my experience?](#past_chats)
         *   [How does Google handle my data when I use Gemini Apps while signed out?](#signed_out)
     *   **[Location & other permissions information](#location)**
         *   [What location information do Gemini Apps collect, why, and how is it used?](#location_info)
@@ -1263,7 +1263,7 @@ Depending on eligibility and your settings, Gemini can remember specific facts, 
 
 Gemini Apps use your instructions ("Saved info" in some regions) to customize your experience and help you get things done, like completing scheduled actions and tasks. This data remains saved until you choose to delete it. You can stop saving instructions anytime. [Learn more](https://support.google.com/gemini/answer/16598625).
 
-How can I control whether Gemini Apps use my past chats to personalize my experience?
+How can I control whether Gemini Apps use my past chats and tasks to personalize my experience?
 
 Gemini can personalize your experience and help you get things done (like tasks) by referencing your chats in [Gemini History](https://myactivity.google.com/product/gemini?utm_source=help) and using them to generate personalized insights. [Learn how to turn this Memory feature on or off](https://support.google.com/gemini/answer/16598469#control_past_chats).
 
@@ -1276,13 +1276,13 @@ If Memory is on:
 
 **Task memory**
 
-For eligible users with Memory on, Gemini can personalize your experience and help you get things done by referencing your tasks. This helps Gemini remember your workflows, project context, preferences, people in your world, and personal details across conversations. This lets you work on multi-step tasks without repeating details.
+For [eligible users](https://support.google.com/gemini/answer/18920874) with Memory on, Gemini can personalize your experience and help you get things done by referencing your tasks. This helps Gemini remember your workflows, project context, preferences, people in your world, and personal details across conversations. This lets you work on multi-step tasks without repeating details.
 
 If Memory is on:
 
 *   Gemini may use sensitive info you provided in your tasks to personalize your experience.
 *   You can start a Temporary Chat to discuss info that you don’t want Gemini to remember or use to personalize your experience.
-*   You can view, edit and delete available Task Memories.
+*   You can view, edit and delete available [Task Memories](https://gemini.google.com/personalization-settings).
 *   If you delete a task memory, the action that created that memory may still be stored in your Gemini history. [Learn how to manage & delete your history in Gemini Apps](https://support.google.com/gemini/answer/13278892).  
      
 
