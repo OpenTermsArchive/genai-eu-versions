@@ -1,4 +1,4 @@
-[Terms](https://legal.mistral.ai/terms/get-started)[AI Models](https://legal.mistral.ai/ai-governance/models)[AI Systems](https://legal.mistral.ai/ai-governance/ai-systems)
+[Terms](https://legal.mistral.ai/terms/get-started)[AI Models](https://legal.mistral.ai/ai-governance/models)[AI Systems](https://legal.mistral.ai/ai-governance/ai-systems)[Marking and Detection](https://legal.mistral.ai/ai-governance/marking-and-detection)
 
 Privacy Policy
 ==============
