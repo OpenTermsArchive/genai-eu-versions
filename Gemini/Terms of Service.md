@@ -610,12 +610,12 @@ Disclaimers
 
 - - -
 
-Gemini Enterprise – Business Edition Additional Terms of Service
-================================================================
+GEMINI TEAM ADDITIONAL TERMS OF SERVICE
+=======================================
 
-_These terms apply only to Gemini Enterprise – Business Edition and do not apply to any_ [_Google Cloud Platform services_](https://cloud.google.com/terms/services)_, including_ [_Gemini Enterprise – Standard Edition_](https://cloud.google.com/gemini/enterprise/docs/editions).
+_These terms apply only to Gemini Enterprise - Business Edition and do not apply to any_ [_Google Cloud Platform services_](https://cloud.google.com/terms/services)_, including_ [_Gemini for business_](https://cloud.google.com/agentspace/docs/editions).
 
-To use **Gemini Enterprise – Business Edition** (the **"Service"**), you must accept (1) the [Google Terms of Service](https://policies.google.com/terms?hl=en-US), and (2) these Gemini Enterprise – Business Edition Additional Terms of Service (the **"Additional Terms"**). Terms that are not defined in these Additional Terms have the meanings given to them in the Google Terms of Service.
+To use **Gemini Team** (the **"Service"**), you must accept (1) the [Google Terms of Service](https://policies.google.com/terms?hl=en-US), and (2) these Gemini Team Additional Terms of Service (the **"Additional Terms"**). Terms that are not defined in these Additional Terms have the meanings given to them in the Google Terms of Service.
 
 Please read these documents carefully. Together, these documents are known as the **"Terms"**. They establish what you can expect from us as you use our services, and what we expect from you.
 
@@ -631,13 +631,22 @@ We also encourage you to read our [Privacy Policy](https://policies.google.com/p
 2\. Payments
 ------------
 
-**Payment Obligations.** The Administrator is responsible for all fees and applicable taxes associated with their Team. All fees are based on our then-current prices.
+Billing and payments for the Service are handled by [Cloud Billing](https://cloud.google.com/billing/docs/concepts) in the Google Cloud Platform.
 
-**Billing.** By providing a payment method, the Administrator authorizes Google or its payment processor to charge all applicable fees. The Administrator must maintain complete and accurate billing information.
+As such, while these Terms govern your use of the Services, the following sections of the [Google Cloud Terms of Service](https://cloud.google.com/terms) as applicable to the Google Cloud Platform (or "GCP Services" as defined in the Google Cloud Terms of Service), will govern payments, invoicing, billing, payment disputes, and related issues pertaining to the Service, as if the Service were a GCP Paid Service for purposes of those sections and for the Fees provision:
 
-**Price Changes.** We may change our prices, but we will provide the Administrator at least 15 days’ notice before any changes take effect.
+*   Section 2 (Payment Terms);
+*   Section 14 (Miscellaneous);
+*   Section 15 (Regional Modifications), as applicable to:
+*   Governing Law and Dispute Resolution;
+*   Payment, Taxes, and Invoice Disputes;
+*   Currency Conversion; and
+*   Other Regional Modifications; and
+*   the Pricing and Billing Terms of the Service Specific Terms at [https://cloud.google.com/terms/service-terms](https://cloud.google.com/terms/service-terms), including the Supplemental Paid Credit Terms at [https://cloud.google.com/terms/supplemental-paid-credit](https://cloud.google.com/terms/supplemental-paid-credit) (the "Supplemental Paid Credit Terms").
 
-**Late Payments.** We may suspend or terminate access to the Service if fees are past due. All fees are non-refundable unless required by law.
+"**Fees**" (as used in the [Google Cloud Terms of Service](https://cloud.google.com/terms)) for Paid Services are as specified on our [pricing](https://support.google.com/g/answer/16551831) page. Google may make changes to this pricing from time to time, effective 30 days after they are posted unless otherwise specified (or in the case of new Paid Services, where pricing takes effect immediately unless otherwise specified). Your continued use of the Paid Services constitutes your consent to those changes.
+
+For clarity, these Terms do not govern your direct use of any Google Cloud Platform service (including those listed on the [Google Cloud Services Summary](https://cloud.google.com/terms/services)).
 
 3\. Data Use
 ------------
@@ -684,11 +693,11 @@ You’re contracting for the Service with the entity identified below, and when 
 | Indonesia | PT Google Cloud Indonesia (**"Google Cloud Indonesia"**), a company organized under the laws of Indonesia with its address at Pacific Century Place Tower, Level 45, Sudirman Central Business District, Lot 10, Jalan Jenderal Sudirman, Kav. 52-53, Jakarta, Indonesia, 12190 |
 | Japan | Google Cloud Japan G.K. (**"Google Cloud Japan"**), a company organized under the laws of Japan with its address at SHIBUYA STREAM, 3-21-3 Shibuya, Shibuya-ku, Tokyo 150-0002, Japan |
 | New Zealand | Google New Zealand Limited (**"Google New Zealand"**), a company organized under the laws of New Zealand with its address at PWC Tower, Level 27, 188 Quay Street, Auckland, New Zealand 1010 |
-| South Korea | Google Cloud Korea LLC, (**"Google Cloud Koea"**) a company organized under the laws of the Republic of Korea with its address at Gangnam Finance Center 20fl., 152 Teheran-ro, Gangnam-gu, Seoul, South Korea |
+| South Korea | Google Cloud Korea LLC, (**"Google Cloud Korea"**) a company organized under the laws of the Republic of Korea with its address at Gangnam Finance Center 20fl., 152 Teheran-ro, Gangnam-gu, Seoul, South Korea |
 | Brazil | Google Cloud Brasil Computação e Serviços de Dados Ltda, a company organized under the laws of Brazil with its address at Av. Brigadeiro Faria Lima, 3729, 4º e 5º andares, Itaim Bibi, São Paulo, Brasil |
 | Canada | Google Cloud Canada Corporation, a company organized under the laws of Canada with its address at 111 Richmond Street West, Toronto, ON M5H 2G4, Canada |
 | Europe, Middle East and Africa, except France, Italy and Poland | Google Cloud EMEA Limited, a company organized under the laws of Ireland with its address at 70 Sir John Rogerson’s Quay, Dublin 2, Ireland |
-| France | Google Cloud France SARL, a company organized under the laws of France with its address at 8 Rue de Londres, Paris 75009, France |
+| France | Google Cloud France, a company organized under the laws of France with its address at 8 Rue de Londres, Paris 75009, France |
 | Italy | Google Cloud Italy S.r.l., a company organized under the laws of Italy with its address at Via Federico Confalonieri 4 Milan, 20124, Italy |
 | Mexico | Google Cloud México, S. de R.L. de C.V. a company organized under the laws of Mexico with its address at Montes Urales 445, Piso 5, Lomas de Chapultepec I Sección, Miguel Hidalgo, Ciudad de México, 11000, México |
 | Poland | Google Cloud Poland Sp. z o.o, a company organized under the laws of Poland with its address at Rondo Daszyńskiego 2C, 00-843 Warsaw, Poland |
@@ -708,6 +717,6 @@ The Service is provided to you by your Google contracting entity, except as desc
 
 (f) if your billing address is in South Korea, Google Cloud Korea is an authorized reseller of GAP, and when the [Google Terms of Service](https://policies.google.com/terms), these Additional Terms, the [Google Privacy Policy](https://policies.google.com/privacy?hl=en-US), or the [Google Data Processing Addendum](https://business.safety.google/processorterms/) refer to "Google," "we," "us," "our" or the "data controller," they mean GAP and/or its affiliates (including Google Cloud Korea), as the context requires (and even if the Google Terms of Service or Google Privacy Policy states otherwise).
 
-**Previous versions** _(Last modified March 30, 2026)_
+**Previous versions** _(Last modified December 7, 2026)_
 
-[December 18, 2025](https://cloud.google.com/archive/terms/gemini-enterprise/business-20251218)[November 18, 2025](https://cloud.google.com/archive/terms/gemini-enterprise/business-20251118)
+[March 30, 2026](https://cloud.google.com/archive/terms/gemini-enterprise/business-20260330)[December 18, 2025](https://cloud.google.com/archive/terms/gemini-enterprise/business-20251218)[November 18, 2025](https://cloud.google.com/archive/terms/gemini-enterprise/business-20251118)
