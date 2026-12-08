@@ -610,12 +610,12 @@ Disclaimers
 
 - - -
 
-GEMINI TEAM ADDITIONAL TERMS OF SERVICE
-=======================================
+GEMINI ENTERPRISE - BUSINESS EDITION ADDITIONAL TERMS OF SERVICE
+================================================================
 
 _These terms apply only to Gemini Enterprise - Business Edition and do not apply to any_ [_Google Cloud Platform services_](https://cloud.google.com/terms/services)_, including_ [_Gemini for business_](https://cloud.google.com/agentspace/docs/editions).
 
-To use **Gemini Team** (the **"Service"**), you must accept (1) the [Google Terms of Service](https://policies.google.com/terms?hl=en-US), and (2) these Gemini Team Additional Terms of Service (the **"Additional Terms"**). Terms that are not defined in these Additional Terms have the meanings given to them in the Google Terms of Service.
+To use **Gemini Enterprise - Business Edition** (the **"Service"**), you must accept (1) the [Google Terms of Service](https://policies.google.com/terms?hl=en-US), and (2) these Gemini Enterprise - Business Edition Additional Terms of Service (the **"Additional Terms"**). Terms that are not defined in these Additional Terms have the meanings given to them in the Google Terms of Service.
 
 Please read these documents carefully. Together, these documents are known as the **"Terms"**. They establish what you can expect from us as you use our services, and what we expect from you.
 
