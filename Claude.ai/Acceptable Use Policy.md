@@ -5,7 +5,7 @@
 Usage Policy
 ============
 
-[Download PDF](https://assets.claude.com/88cf16e8b7d203be16d2c726bcd28a6ec7c7f5c8.pdf)
+[Download PDF](https://assets.claude.com/2cfdf64a3d6099f2319bb70fab9daf6992f8795d.pdf)
 
 *   [01Universal Usage Standards](#universal-usage-standards)
 *   [02High-risk Use Case Requirements](#high-risk-use-case-requirements)
@@ -13,7 +13,7 @@ Usage Policy
 
 Effective
 
-Nov 12, 2026
+Dec 8, 2026
 
 Type
 
@@ -22,10 +22,6 @@ Policy
 Audience
 
 All users
-
-Language
-
-English
 
 Version history
 
@@ -87,6 +83,15 @@ This includes using our products or services to:
 *   Conduct denial-of-service attacks, or develop tools for denial-of-service attacks or managing botnets
 
 _This section does not prohibit security research, testing, or tool development conducted on systems you own or operate, with the authorization of the system owner, or within the scope of an authorized bug bounty program or vulnerability disclosure policy, provided the activity complies with applicable law. For work covered by our real-time cyber safeguards, users may apply for adjusted access through our Cyber Verification Program._
+
+### Do Not Develop Cryptographic Attacks
+
+This includes using our products or services to:
+
+*   Develop novel or improved methods to break widely used cryptography deployed in real-world systems, including legacy or deprecated schemes
+*   Develop novel or improved techniques for solving the mathematical problems that widely deployed cryptography relies on for its security
+
+_This section does not prohibit learning about, teaching, or explaining published work, using or implementing cryptography, designing new cryptographic schemes, or unrelated mathematical research, provided these activities are not used for the purposes prohibited above._
 
 ### Do Not Develop or Design Weapons
 
