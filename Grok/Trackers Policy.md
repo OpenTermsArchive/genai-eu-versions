@@ -1,7 +1,7 @@
 SpaceX Super Intelligence Cookie Policy
 =======================================
 
-_Effective: November 4, 2026 ([previous version](https://x.ai/legal/cookie-policy/previous-2026-10-12))_
+_Effective: December 7, 2026 ([previous version](https://x.ai/legal/cookie-policy/previous-2026-11-04))_
 
 On this page
 
@@ -71,6 +71,7 @@ Below is a list of cookies used on our Service:
 | xAI | xai\_anon\_id | Consent Management | 2 years | .x.ai | Essential |
 | xAI | gtm\_test | Service Functionality | 7 days | accounts.x.ai | Essential |
 | xAI | \_\_Host-id-token-nonce | Security | 12 hours | grok.com | Essential |
+| xAI | \_\_Host-ot\_choice | Consent Management | 1 year | grok.com, x.ai, spacexsi.com | Essential |
 | Google (Sign-In) | g\_state | Service Functionality | 6 Months | grok.com | Essential |
 | OneTrust | OptanonConsent | Consent Management | 1 year | .grok.com, x.ai, accounts.x.ai, console.x.ai | Essential |
 | OneTrust | OptanonAlertBoxClosed | Consent Management | 1 year | .grok.com, x.ai, accounts.x.ai, console.x.ai | Essential |
