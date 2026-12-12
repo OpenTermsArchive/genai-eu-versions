@@ -23,6 +23,10 @@ Audience
 
 All users
 
+Language
+
+English
+
 Version history
 
 See version history
