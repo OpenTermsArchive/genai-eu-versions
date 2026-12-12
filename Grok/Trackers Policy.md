@@ -1,7 +1,7 @@
 SpaceX Super Intelligence Cookie Policy
 =======================================
 
-_Effective: December 7, 2026 ([previous version](https://x.ai/legal/cookie-policy/previous-2026-11-04))_
+_Effective: December 11, 2026 ([previous version](https://x.ai/legal/cookie-policy/previous-2026-12-07))_
 
 On this page
 
@@ -24,7 +24,7 @@ SpaceXSI uses first-party and third-party cookies to provide you services and re
 *   **Essential Cookies** – used for providing our Services, applications, and other essential functionalities. You cannot disable essential cookies and tools, since they are required for our Services to function.
 *   **Non-Essential Cookies** – These cookies are not essential for our Services to function, but they enhance your experience and the performance of our Services. You can enable or disable them at any time. They include:
     *   **Performance Cookies** – used to count visitor traffic so that we can measure and improve the performance of our Services.
-    *   **Targeting Cookies** – used by us and our partners to track the effectiveness of specific ads on third-party properties through to SpaceXSI account sign ups and subscriptions. Our third-party advertising partners may use these cookies to show you relevant ads on other third-party websites and platforms. If you do not allow these cookies, you will experience less targeted advertising.
+    *   **Targeting Cookies** – used by us and our partners to track the effectiveness of specific ads on third-party properties through to SpaceXSI account sign ups and subscriptions. Our third-party advertising partners may use these cookies to show you relevant ads on other third-party websites and platforms. If you do not allow these cookies, you will experience less targeted advertising. If these cookies and Performance Cookies are both on for grok.com and you then download the Grok Bot desktop app there, we may share the visitor identifier that grok.com stores in your browser (the value stored as `htjs_anonymous_id`) with Anysphere, Inc. ("Anysphere"), which operates the app's sign-in on cursor.com, so that we and Anysphere can measure which visits and ads lead to Grok Bot downloads and sign-ins to the app. Anysphere may store the identifier in the `__Host-xai_htid` cookie on cursor.com for up to 7 days. We do not share the identifier in this way if either of these cookie categories is turned off, or if your browser sends a "Do Not Track" or Global Privacy Control signal. Sections 4 and 5 of our [Privacy Policy](https://x.ai/legal/privacy-policy) describe what happens to an identifier that has been shared.
 
 You have control over the personal information you wish for us to collect through cookies and other tracking technologies and have the ability to choose your preferences with regard to our use of cookies and technologies in your interactions with our Services. Depending on your location, you may have the ability to adjust your preferences in a variety of ways.
 
@@ -33,7 +33,7 @@ For example, you may be presented with a notice upon your first visit to our Ser
 You may also adjust your preferences at any time by:
 
 1.  On [accounts.x.ai](https://accounts.x.ai/), go to the Data tab and click Manage under Cookie Settings
-2.  On [grok.com](https://grok.com/), go to the Data Controls tab under Settings and click Manage under Cookie Settings
+2.  On [grok.com](https://grok.com/), click Privacy choices or Your privacy choices in the footer, or go to the Data Controls tab under Settings and click Manage under Cookie Settings
 3.  On [x.ai](https://x.ai/), click Privacy choices in the footer
 
 [List of cookies](#list-of-cookies)
@@ -86,9 +86,10 @@ Below is a list of cookies used on our Service:
 | Mixpanel | mp\_<token>\_mixpanel | Analytics | 1 year | .grok.com, .x.ai | Non-Essential |
 | Mixpanel | mp\_<consumer-token>\_mixpanel | Analytics | 1 year | .x.ai | Non-Essential |
 | xAI | xai\_utm | Analytics | 1 day | accounts.x.ai | Non-Essential |
-| Hightouch | htjs\_anonymous\_id | Analytics | 1 year | .grok.com, x.ai | Non-Essential |
+| Hightouch | htjs\_anonymous\_id | Analytics, Advertising | 1 year | .grok.com, x.ai | Non-Essential |
 | Hightouch | htjs\_user\_id | Analytics | 1 year | .grok.com, x.ai | Non-Essential |
 | Hightouch | htjs\_sesh | Analytics | 1 year | .grok.com, x.ai | Non-Essential |
+| Anysphere | \_\_Host-xai\_htid | Advertising | 7 days | cursor.com | Non-Essential |
 | xAI | \_ca\_<key> | Advertising | 90 Days | .grok.com, x.ai | Non-Essential |
 | xAI | xai\_attr\_redirect | Analytics | 1 day | accounts.x.ai | Non-Essential |
 | xAI | xai\_analytics\_early\_start | Analytics | 10 min | x.ai | Non-Essential |
