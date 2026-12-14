@@ -806,7 +806,7 @@ _close_
 
 - - -
 
-### **Last updated:** December 2, 2026
+### **Last updated:** December 14, 2026
 
 Table of contents
 -----------------
@@ -851,11 +851,12 @@ Table of contents
         *   [What happens when I share a photo or video from a media gallery connected app with Gemini Apps?](#google_photos_content)
     *   **[Connected Apps and Gemini](#extensions)**
         *   [What happens with my data that Gemini, Connected Apps, and other services exchange?](#data_exchange)
-        *   [How can I allow Gemini to personalize my experience with my data from Connected Apps?](#app_data_personalization)
+        *   [](#app_data_personalization)[How can I allow Gemini to personalize my experience with my data from Connected Apps?](#app_data_personalization)
         *   [How is my data used to make calls & send messages with Connected Apps in Gemini?](#comms_ext)
     *   **[Tasks in Gemini](#gemini_agent)**
         *   [How does Gemini use my data with the remote browser and remote computer?](#agent_browser_data)
         *   [What happens to my data when I text with Gemini for tasks?](#text_data)
+        *   [What happens to my data when I use proactive help in Gemini?](#proactive_help)
         *   [What happens when you turn off task mode?](#turn_off_spark)
     *   **[Gemini Live](#gemini_live)**
         *   [How does Google work with Gemini Live data?](#live_data)
@@ -875,9 +876,7 @@ Table of contents
     *   **[Notebooks](#notebooks)**
         *   [What happens to my data when I use Notebooks in Gemini?](#notebook_data)
     *   **[Avatars](#avatar)**
-        
         *   [What happens to my data when I create an avatar in Gemini Apps?](#avatar_data)
-        
         *   [What happens to my data when I share my avatar with other users?](#share_avatar)
     *   **[Canvas](#canvas)**
         *   [What happens to my data when I interact with Canvas web apps?](#canvas_data)
@@ -1015,7 +1014,7 @@ Please [respect others' rights](https://policies.google.com/terms/generative-ai/
 Questions
 ---------
 
-**Last updated:** December 2, 2026
+**Last updated:** December 14, 2026
 
 [Expand all](#privacy_questions&gemini_apps&right_to_object&legal_basis&ads&human_review&retention&feedback&keep_activity_setting&audio_live&saved_info&past_chats&signed_out&location_info&precise_location&assistant_data&mobile_permissions&uploaded_images&google_photos_content&data_exchange&app_data_personalization&comms_ext&agent_browser_data&turn_off_spark&live_data&chrome_data&mydata_screen_automation&mydata_agentic_calling&shopping_cart&shopping_data&gems_from_labs_data&import_chats&notebook_data&avatar_data&canvas_data&janus_stw&tos) [Collapse all](https://support.google.com/gemini/answer/13594961#privacy_questions)
 
@@ -1496,6 +1495,21 @@ What happens to my data when I text with Gemini for tasks?
 Texts between you and Gemini for tasks are sent over RCS Business Messaging and are not end-to-end encrypted. These texts may be accessible by your carrier, subject to their privacy policy and terms, and could include information from your Connected Apps (such as Gmail, Drive, Docs, Calendar, and Photos).
 
 Please don’t enter confidential information that you wouldn’t want your mobile carrier to see.
+
+What happens to my data when I use proactive help in Gemini?
+
+Gemini can offer proactive help—such as morning briefings, timely check-ins, and suggestions—based on your history and Connected Apps data. Proactive help requires your [Gemini History](https://myactivity.google.com/product/gemini?utm_source=help) setting and Tasks to be on.
+
+**Here are more details:**
+
+*   **Background proactive check-ins:** When proactive help is on, Gemini periodically checks for helpful updates in the background using info from your chats and tasks, what Gemini remembers about you (depending on your settings), and your connected apps (such as Gmail, Calendar, Drive, and other apps you connect).
+*   **History and AI training:** Proactive updates you receive in Gemini are saved in [Gemini History](https://myactivity.google.com/product/gemini?utm_source=help) and used per the [Gemini Apps Privacy Notice](https://support.google.com/gemini/answer/13594961?#privacy_notice). 
+
+**Keep in mind**
+
+*   You can turn proactive help off or manage your preferences anytime in your Gemini settings. 
+*   Turning proactive help off stops future proactive updates and clears Gemini’s background check-in schedules, but does not turn off marketing or other Google communications, does not stop scheduled actions you created, and does not delete your history or your remote browser and remote computer data (which you can manage separately in [Gemini History](https://myactivity.google.com/product/gemini?utm_source=help) and [your Task settings](https://gemini.google.com/gemini-spark)).
+*   Deleting your Gemini history does not turn off future proactive updates (turn off proactive help in Settings to stop them). Turning off Tasks pauses proactive help without deleting your history .
 
 What happens when you turn off task mode?
 
