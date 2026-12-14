@@ -34,35 +34,6 @@ Europe privacy policy
 *   [14\. Useful resources](https://openai.com/policies/eu-privacy-policy/#useful-resources)
     
 
-*   [1\. Personal Data we collect](https://openai.com/policies/eu-privacy-policy/#personal-data-we-collect)
-    
-*   [2\. How we use Personal Data](https://openai.com/policies/eu-privacy-policy/#how-we-use-personal-data)
-    
-*   [3\. Disclosure of Personal Data](https://openai.com/policies/eu-privacy-policy/#disclosure-of-personal-data)
-    
-*   [4\. Retention](https://openai.com/policies/eu-privacy-policy/#retention)
-    
-*   [5\. Data controls](https://openai.com/policies/eu-privacy-policy/#data-controls)
-    
-*   [6\. Your rights](https://openai.com/policies/eu-privacy-policy/#your-rights)
-    
-*   [7\. Children](https://openai.com/policies/eu-privacy-policy/#children)
-    
-*   [8\. Security](https://openai.com/policies/eu-privacy-policy/#security)
-    
-*   [9\. Legal bases for processing](https://openai.com/policies/eu-privacy-policy/#legal-bases-for-processing)
-    
-*   [10\. Data transfers](https://openai.com/policies/eu-privacy-policy/#data-transfers)
-    
-*   [11\. Changes to the privacy policy](https://openai.com/policies/eu-privacy-policy/#changes-to-the-privacy-policy)
-    
-*   [12\. Data controller](https://openai.com/policies/eu-privacy-policy/#data-controller)
-    
-*   [13\. How to contact us](https://openai.com/policies/eu-privacy-policy/#how-to-contact-us)
-    
-*   [14\. Useful resources](https://openai.com/policies/eu-privacy-policy/#useful-resources)
-    
-
 ([Previous version⁠](https://openai.com/policies/eu-privacy-policy/revisions/2026-06-04/))
 
 For individuals outside the European Economic Area, United Kingdom, and Switzerland, you can read [this version⁠](https://openai.com/policies/communications-privacy-policy/) of our Privacy Policy.
@@ -343,13 +314,6 @@ How your data is used to improve model performance
 Learn more about how OpenAI uses content from our services to improve and train our models.
 
 Services for individuals, such as ChatGPT, Sora, and Operator
-
-*   [Services for individuals, such as ChatGPT, Sora, and Operator](https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/#services-for-individuals-such-as-chatgpt-sora-and-operator)
-    
-*   [Services for businesses, such as ChatGPT Team, ChatGPT Enterprise, and our API Platform](https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/#services-for-businesses-such-as-chatgpt-team-chatgpt-enterprise-and-our-api-platform)
-    
-*   [What the process looks like](https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/#what-the-process-looks-like)
-    
 
 *   [Services for individuals, such as ChatGPT, Sora, and Operator](https://openai.com/policies/how-your-data-is-used-to-improve-model-performance/#services-for-individuals-such-as-chatgpt-sora-and-operator)
     
