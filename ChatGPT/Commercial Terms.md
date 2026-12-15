@@ -3,9 +3,9 @@ Updated: 1 December 2025
 OpenAI Services Agreement
 =========================
 
-[Download PDF](https://cdn.openai.com/osa/openai-services-agreement.pdf)[View previous business terms](https://openai.com/policies/may-2025-business-terms/)
+[Download PDF](https://cdn.openai.com/osa/openai-services-agreement.pdf)
 
-**Effective: January 1, 2026**
+**Effective: January 1, 2026** ([Previous version⁠](https://openai.com/policies/services-agreement/revisions/2025-05-01/))
 
 _This OpenAI Services Agreement only applies to use of OpenAI’s APIs, ChatGPT Enterprise, ChatGPT Business, ChatGPT for Clinicians, and other services for customers who are businesses and developers, and does not apply to OpenAI services used by consumers or individuals unless specified above._
 
