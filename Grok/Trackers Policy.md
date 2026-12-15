@@ -72,6 +72,7 @@ Below is a list of cookies used on our Service:
 | xAI | xai\_anon\_id | Consent Management | 2 years | .x.ai | Essential |
 | xAI | gtm\_test | Service Functionality | 7 days | accounts.x.ai | Essential |
 | xAI | \_\_Host-id-token-nonce | Security | 12 hours | grok.com | Essential |
+| xAI | \_\_Host-grok\_signin\_challenge | Security – keeps a sign-in verification step in progress while you enter a code we emailed you | 70 min | grok.com | Essential |
 | xAI | \_\_Host-ot\_choice | Consent Management | 1 year | grok.com, x.ai, spacexsi.com | Essential |
 | Google (Sign-In) | g\_state | Service Functionality | 6 Months | grok.com | Essential |
 | OneTrust | OptanonConsent | Consent Management | 1 year | .grok.com, x.ai, accounts.x.ai, console.x.ai | Essential |
