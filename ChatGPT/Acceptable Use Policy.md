@@ -194,6 +194,17 @@ Using ChatGPT agent in line with our policies
 *   [5\. Circumventing Restrictions and Safeguards](#circumventing-restrictions-and-safeguards)
     
 
+*   [1\. Misleading Activities](#misleading-activities)
+    
+*   [2\. Illegal Activities](#illegal-activities)
+    
+*   [3\. Harmful Activities](#harmful-activities)
+    
+*   [4\. High Stakes Domains](#high-stakes-domains)
+    
+*   [5\. Circumventing Restrictions and Safeguards](#circumventing-restrictions-and-safeguards)
+    
+
 _Note: These guidelines also apply to any ongoing use of the standalone Operator product._
 
 All ChatGPT agent users have agreed to OpenAI’s [Usage Policies⁠](https://openai.com/policies/usage-policies/), Service Terms, and Terms of Use. These policies apply universally to OpenAI services and are designed to ensure safe and responsible usage of AI technology. Below are some tips on how to ensure that usage of ChatGPT agent complies with ethical standards, legal requirements, and OpenAI’s Usage Policies.
