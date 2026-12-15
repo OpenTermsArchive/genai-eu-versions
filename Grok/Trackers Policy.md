@@ -54,6 +54,7 @@ Below is a list of cookies used on our Service:
 | xAI | oauth\_link | Security | 1 hour | accounts.x.ai | Essential |
 | xAI | redirect | Login | 1 day | accounts.x.ai | Essential |
 | xAI | oauth\_fresh\_login | Login | 2 min | accounts.x.ai | Essential |
+| xAI | oauth2\_prompt\_login\_session | Login | 10 min | accounts.x.ai, accounts.spacexsi.com | Essential |
 | xAI | \_\_Host-ot\_bridge | Security | 1 day | accounts.x.ai | Essential |
 | xAI | referrer | Service Functionality | 7 days | accounts.x.ai | Essential |
 | xAI | referrer\_action | Service Functionality | 7 days | accounts.x.ai | Essential |
