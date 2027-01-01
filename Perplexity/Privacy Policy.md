@@ -1,7 +1,7 @@
 Perplexity Privacy Notice
 =========================
 
-Last updated 23 October 2026
+Last updated 1 January 2027
 
 This Privacy Notice (“Notice”) applies to personal data Perplexity AI, Inc. and its affiliates (collectively, “Perplexity,” “we,” “us,” or “our”) collects through our websites, the Comet browser, mobile applications (the “app”), and other services (the “services”). This notice does not apply to data collected through Perplexity’s [Enterprise](https://www.perplexity.ai/enterprise) and [API](https://docs.perplexity.ai/docs/resources/privacy-security) offerings where we act as a service provider or processor with regard to the data collected through those systems.
 
@@ -154,7 +154,9 @@ We may change our Notice and privacy practices. New notices will be published on
 
 **Children**
 
-Our websites and online services are not meant for children under 13 years old, and we do not knowingly collect personal data from children under age 16 without parental consent. Children under 13 should not give us their personal data.
+Our websites and online services are intended only for individuals who are at least 18 years old and legally adults under the laws where they live. If the age of adulthood where you live is higher than 18, you must meet that higher age requirement.
+
+We do not knowingly collect personal data from children under 18 except as needed to determine eligibility, block access, or comply with law. If you do not meet our age requirements, you should not give us your personal data.
 
 **Data Subject Rights Contact Information**
 
@@ -183,6 +185,10 @@ Important: Please cancel any active subscription before you delete your account,
 **Option 2: Submit the Data Request Form**
 
 You may also submit a privacy request to our team using our Data Request Form: [https://perplexity.typeform.com/datarequest](https://perplexity.typeform.com/datarequest)
+
+**Option 3: Email Perplexity’s Privacy Team**
+
+You may also contact our privacy team at [privacy@perplexity.ai](mailto:privacy@perplexity.ai).
 
 **Other Inquiries**
 
